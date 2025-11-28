@@ -22,4 +22,14 @@ a {
 
 ::-webkit-scrollbar {
   width: 10px;
-  height: 1
+  height: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: #0b1222;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #30374a;
+  border-radius: 999px;
+}
